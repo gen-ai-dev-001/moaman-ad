@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react-swc";
 import { resolve } from "node:path";
 import AutoImport from "unplugin-auto-import/vite";
 
-const base = process.env.BASE_PATH || "/";
+const base = process.env.BASE_PATH || "/01/";
 const isPreview = process.env.IS_PREVIEW ? true : false;
 // https://vite.dev/config/
 export default defineConfig({
@@ -80,5 +80,11 @@ export default defineConfig({
     port: 3000,
     host: "0.0.0.0",
     allowedHosts: [".trycloudflare.com"],
+    proxy: {
+      '/api': {
+        target: 'http://127.0.0.1:9500',
+        changeOrigin: true,
+      },
+    },
   },
 });

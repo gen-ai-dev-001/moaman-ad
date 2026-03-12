@@ -15,15 +15,17 @@ export default function HomePage() {
     setSubmitStatus('idle');
 
     try {
-      const formElement = e.currentTarget;
-      const formDataToSend = new FormData(formElement);
-      
-      const response = await fetch('https://readdy.ai/api/form/d6p91ok4k19g20dvqn70', {
+      const response = await fetch('/api/jjang-ad-01', {
         method: 'POST',
         headers: {
-          'Content-Type': 'application/x-www-form-urlencoded',
+          'Content-Type': 'application/json',
         },
-        body: new URLSearchParams(formDataToSend as any).toString(),
+        body: JSON.stringify({
+          name: formData.name,
+          phone: formData.phone,
+          interest: formData.interest,
+          source: 'ad-landing',
+        }),
       });
 
       if (response.ok) {
@@ -49,7 +51,7 @@ export default function HomePage() {
       {/* 메인 이미지 섹션 */}
       <div className="w-full">
         <img 
-          src="/banner.jpg"
+          src={`${__BASE_PATH__}banner.jpg`}
           alt="짱한의원 1:1 맞춤형 프로그램"
           className="w-full h-auto object-cover"
         />
