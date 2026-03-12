@@ -156,27 +156,6 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/* 푸터 */}
-      <footer className="bg-gradient-to-r from-pink-500 to-pink-600 text-white py-12 px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
-            <div>
-              <h3 className="text-2xl font-bold mb-4">짱한의원</h3>
-              <p className="text-pink-100 mb-2">개인의 체질과 라이프스타일에 맞춘</p>
-              <p className="text-pink-100">1:1 맞춤형 프로그램</p>
-            </div>
-            <div>
-              <h4 className="text-lg font-bold mb-4">상담 문의</h4>
-              <p className="text-3xl font-bold mb-2">02·515·1079</p>
-              <p className="text-pink-100">평일 09:00 - 18:00</p>
-              <p className="text-pink-100">토요일 09:00 - 14:00</p>
-            </div>
-          </div>
-          <div className="border-t border-pink-400 pt-6 text-center text-pink-100 text-sm">
-            <p>&copy; 2024 짱한의원. All rights reserved.</p>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }
