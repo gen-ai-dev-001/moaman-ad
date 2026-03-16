@@ -26,12 +26,13 @@ export default function HomePage() {
     setSubmitStatus('idle');
 
     try {
-      const response = await fetch('/api/jjang-ad-01', {
+      const response = await fetch('/api/jjang-ad', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({
+          project: '01',
           name: formData.name,
           phone: formData.phone,
           interest: formData.interest,
@@ -74,10 +75,11 @@ export default function HomePage() {
     setIsBottomSubmitting(true);
     setBottomSubmitStatus('idle');
     try {
-      const response = await fetch('/api/jjang-ad-01', {
+      const response = await fetch('/api/jjang-ad', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
+          project: '01',
           name: bottomFormData.name,
           phone: bottomFormData.phone,
           interest: bottomFormData.interest,
