@@ -156,6 +156,18 @@ export default function HomePage() {
         </div>
       </div>
 
+      {/* 하단 고정 간편문의 바 */}
+      <div className="pb-16" /> {/* 고정바 높이만큼 여백 */}
+      <div className="fixed bottom-0 left-0 right-0 bg-pink-600 shadow-[0_-2px_10px_rgba(0,0,0,0.15)] z-50">
+        <button
+          onClick={() => {
+            document.getElementById('consultation-form')?.scrollIntoView({ behavior: 'smooth' });
+          }}
+          className="w-full py-4 text-white font-bold text-lg tracking-wide hover:bg-pink-700 transition-colors"
+        >
+          간편문의하기
+        </button>
+      </div>
     </div>
   );
 }
