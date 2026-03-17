@@ -23,9 +23,8 @@ export default function HomePage() {
   const interestOptions = [
     { value: '', label: '상담선택' },
     { value: '슈링크 리프팅', label: '슈링크 리프팅' },
-    { value: '더블 멍아 리프트', label: '더블 멍아 리프트' },
+    { value: '더블 코어 리프팅', label: '더블 코어 리프팅' },
     { value: 'V라인 리프팅', label: 'V라인 리프팅' },
-    { value: '기타 상담', label: '기타 상담' },
   ];
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
