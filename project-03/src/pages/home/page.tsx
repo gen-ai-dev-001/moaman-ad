@@ -22,10 +22,9 @@ export default function HomePage() {
 
   const interestOptions = [
     { value: '', label: '상담선택' },
-    { value: '슈링크 리프팅', label: '슈링크 리프팅' },
-    { value: '더블 멍아 리프트', label: '더블 멍아 리프트' },
-    { value: 'V라인 리프팅', label: 'V라인 리프팅' },
-    { value: '기타 상담', label: '기타 상담' },
+    { value: '기미, 잡티제거', label: '기미, 잡티제거' },
+    { value: '흉터, 모공치료', label: '흉터, 모공치료' },
+    { value: '잡티, 홍조 제거', label: '잡티, 홍조 제거' },
   ];
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
