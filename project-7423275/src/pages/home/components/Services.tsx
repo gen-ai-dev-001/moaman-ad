@@ -183,20 +183,15 @@ export default function Services({ onConsultClick }: ServicesProps) {
         <div className="absolute bottom-0 right-0 w-80 h-80 bg-gradient-to-tl from-[#00A86B]/30 via-[#00A86B]/10 to-transparent rounded-full blur-3xl"></div>
         
         <div className="max-w-7xl mx-auto px-6 relative z-10">
-          <div className="text-center mb-16">
+          <div className="text-left md:text-center mb-16">
             <h2 className="text-[1.8rem] md:text-5xl font-bold text-[#00A86B] mb-4">
               <span className="md:hidden">모아만<br />두피 케어 프로그램</span>
               <span className="hidden md:inline">모아만 두피 케어 프로그램</span>
             </h2>
-            <p className="text-lg text-gray-400 max-w-4xl mx-auto leading-relaxed">
+            <p className="text-lg text-gray-400 max-w-4xl md:mx-auto leading-relaxed">
               <span className="md:hidden">
-                모아만 두피 케어 프로그램은 <br />
-                탈모 초기 예방 효과와<br />
-                모발이식 이후 모발이 잘 성장할 수 있도록 이상적인 두피 환경을 만드는데 <br />
-                목적을 두고 있습니다.<br /><br />
-                탈모의 원인이 되는 각종 두피질환을 치료하고 두피를 청결하고 건강하게 <br />
-                개선시켜 발모를 촉진하는 <br />
-                관리 프로그램 입니다.
+                모아만 두피 케어 프로그램은 탈모 초기 예방<br /> 효과와 모발이식 이후 모발이 잘 성장할 수<br /> 있도록 이상적인 두피 환경을 만드는데<br /> 목적을 두고 있습니다.<br /><br />
+                탈모의 원인이 되는 각종 두피질환을 치료하고<br /> 두피를 청결하고 건강하게 개선시켜<br /> 발모를 촉진하는 관리 프로그램 입니다.
               </span>
               <span className="hidden md:inline">
                 모아만 두피 케어 프로그램은 탈모 초기 예방 효과와 모발이식 이후 모발이 잘 성장할 수 있도록 이상적인 두피 환경을 만드는데 목적을 두고 있습니다. 탈모의 원인이 되는 각종 두피질환을 치료하고 두피를 청결하고 건강하게 개선시켜 발모를 촉진하는 관리 프로그램 입니다.
@@ -225,7 +220,7 @@ export default function Services({ onConsultClick }: ServicesProps) {
                   <h3 className="text-xl md:text-2xl font-bold text-[#091410] mb-3">
                     {service.title}
                   </h3>
-                  <p className="text-gray-600">
+                  <p className="text-gray-600 break-keep">
                     {service.description}
                   </p>
                 </div>

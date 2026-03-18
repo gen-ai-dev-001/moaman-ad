@@ -31,10 +31,10 @@ export default function Hero({ onConsultClick }: HeroProps) {
               <span>시작부터 끝까지</span>
             </h1>
             
-            <div className="space-y-2 mb-10 text-base md:text-lg text-white font-bold">
+            <div className="space-y-2 mb-10 text-base md:text-lg text-white font-bold break-keep">
               <p>K-모발이식의 유산을 완성하다</p>
               <p>오로지 모발이식 한 길만 걸어왔습니다.</p>
-              <p className="leading-[30px] md:leading-normal">모발이식만 연구하고 수술했기에 자신있게 보여드릴 수 있습니다.</p>
+              <p className="leading-[30px] md:leading-normal">모발이식만 연구하고 수술했기에 자신있게<br className="md:hidden" /> 보여드릴 수 있습니다.</p>
             </div>
 
             <div className="flex gap-4 -mt-[15px]">

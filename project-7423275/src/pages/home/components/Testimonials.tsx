@@ -12,7 +12,7 @@ export default function Testimonials() {
       color: 'green'
     },
     {
-      text: '최근에는 모자 없이 밖에 나가는 날들이 많아졌습니다. 헤어 스타일까지 고민할 정도면 말 다했죠?ㅎ 머리가 빠지기 시작한 이후 부터는 모자를 벗을 일은 없다..라고 생각혔었는데 이제 모자도 벗고 그에 맞춰서 멋있는 옷도 입을 수 있게 되었습니다. 정말 감사합니다.',
+      text: '최근에는 모자 없이 밖에 나가는 날들이 많아졌습니다. 헤어 스타일까지 고민할 정도면 말 다했죠?ㅎ 머리가 빠지기 시작한 이후 부터는 모자를 벗을 일은 없다..라고 생각했었는데 이제 모자도 벗고 그에 맞춰서 멋있는 옷도 입을 수 있게 되었습니다. 정말 감사합니다.',
       name: '이○○',
       info: '40대 사업가',
       image: 'https://static.readdy.ai/image/f443d39fe1449f55afd1ce3b19bfa9c0/a29439453fde8424cfeb00ad28b84cb3.png',
@@ -103,7 +103,7 @@ export default function Testimonials() {
                     {/* Content */}
                     <div className="p-6">
                       <div className="text-5xl text-[#091410]/30 mb-3">"</div>
-                      <p className="text-[#091410] text-base leading-relaxed mb-5">
+                      <p className="text-[#091410] text-base leading-relaxed mb-5 break-keep">
                         {testimonial.text}
                       </p>
                       <div className="border-t border-[#091410]/20 pt-4">

@@ -127,7 +127,7 @@ export default function Technology() {
               <h3 className="text-xl font-bold text-[#091410] mb-3">
                 {feature.title}
               </h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
+              <p className="text-gray-600 text-sm leading-relaxed break-keep">
                 {feature.description}
               </p>
             </div>

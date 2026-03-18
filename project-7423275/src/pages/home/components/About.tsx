@@ -26,7 +26,7 @@ export default function About() {
         <div className="grid md:grid-cols-2 gap-8 md:gap-16 items-center mt-8 md:mt-16">
           {/* Left Content */}
           <div>
-            <h2 className="text-[18px] md:text-[30px] font-bold text-[#091410] mb-6 leading-tight">
+            <h2 className="text-[18px] md:text-[30px] font-bold text-[#091410] mb-6 leading-tight break-keep">
               <span className="relative inline-block">
                 <span className="relative z-10 text-[#091410] font-bold">경북대 모발이식센터 출신</span>
                 <span className="absolute bottom-0 left-0 w-full h-full bg-[#00A86B]/20 -z-0"></span>
@@ -36,9 +36,9 @@ export default function About() {
               </span>
             </h2>
             
-            <p className="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed font-medium">
+            <p className="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed font-medium break-keep">
               절개·비절개 모발이식<br />
-              <strong className="text-[#00A86B]">98% 우수한 생착률</strong>과 만족스러운 결과를 만듭니다
+              <strong className="text-[#00A86B]">98% 우수한 생착률</strong>과 만족스러운<br className="md:hidden" /> 결과를 만듭니다
             </p>
 
             <div className="grid grid-cols-2 gap-6">
@@ -47,7 +47,7 @@ export default function About() {
                 <div className="text-sm text-[#1a1a1a]">우수한 생착률</div>
               </div>
               <div className="bg-white p-6 rounded-2xl shadow-md">
-                <div className="text-3xl font-bold text-[#091410] mb-2">10,000모</div>
+                <div className="text-2xl md:text-3xl font-bold text-[#091410] mb-2">10,000모</div>
                 <div className="text-sm text-gray-600">1일 최대 이식</div>
               </div>
             </div>
