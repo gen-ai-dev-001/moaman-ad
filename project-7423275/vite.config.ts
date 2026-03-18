@@ -79,5 +79,6 @@ export default defineConfig({
   server: {
     port: 7423,
     host: "0.0.0.0",
+    allowedHosts: true,
   },
 });

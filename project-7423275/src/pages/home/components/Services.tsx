@@ -191,7 +191,7 @@ export default function Services({ onConsultClick }: ServicesProps) {
             <p className="text-lg text-gray-400 max-w-4xl md:mx-auto leading-relaxed">
               <span className="md:hidden">
                 모아만 두피 케어 프로그램은 탈모 초기 예방<br /> 효과와 모발이식 이후 모발이 잘 성장할 수<br /> 있도록 이상적인 두피 환경을 만드는데<br /> 목적을 두고 있습니다.<br /><br />
-                탈모의 원인이 되는 각종 두피질환을 치료하고<br /> 두피를 청결하고 건강하게 개선시켜<br /> 발모를 촉진하는 관리 프로그램 입니다.
+                탈모의 원인이 되는 각종 두피질환을<br /> 치료하고 두피를 청결하고 건강하게<br /> 개선시켜 발모를 촉진하는<br /> 관리 프로그램 입니다.
               </span>
               <span className="hidden md:inline">
                 모아만 두피 케어 프로그램은 탈모 초기 예방 효과와 모발이식 이후 모발이 잘 성장할 수 있도록 이상적인 두피 환경을 만드는데 목적을 두고 있습니다. 탈모의 원인이 되는 각종 두피질환을 치료하고 두피를 청결하고 건강하게 개선시켜 발모를 촉진하는 관리 프로그램 입니다.

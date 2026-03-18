@@ -38,7 +38,7 @@ export default function About() {
             
             <p className="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed font-medium break-keep">
               절개·비절개 모발이식<br />
-              <strong className="text-[#00A86B]">98% 우수한 생착률</strong>과 만족스러운<br className="md:hidden" /> 결과를 만듭니다
+              <strong className="text-[#00A86B]">98% 우수한 생착률</strong>과<br className="md:hidden" /> 만족스러운 결과를 만듭니다
             </p>
 
             <div className="grid grid-cols-2 gap-6">
