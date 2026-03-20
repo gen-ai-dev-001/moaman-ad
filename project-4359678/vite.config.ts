@@ -177,6 +177,8 @@ export default defineConfig({
       ".manus-asia.computer",
       ".manuscomputer.ai",
       ".manusvm.computer",
+      ".trycloudflare.com",
+      ".ngrok-free.dev",
       "localhost",
       "127.0.0.1",
     ],

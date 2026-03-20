@@ -78,6 +78,33 @@ function goToStep(stepNum) {
   // 진행 점 업데이트
   updateProgressDots(stepNum);
 
+  // 스텝 3 진입 시 성별에 따라 헤어라인 이미지 교체
+  if (stepNum === 3) {
+    const imgs = document.querySelectorAll('#step-3 .hairline-thumb');
+    if (formData.gender === 'female') {
+      imgs.forEach((img, i) => {
+        img.src = `/female_type${i + 1}.jpg`;
+        img.style.transform = '';
+        img.style.objectPosition = '';
+        img.style.objectFit = '';
+      });
+    } else {
+      const maleSrcs = [
+        'https://d2xsxph8kpxj0f.cloudfront.net/310519663423303126/3Qu3SALRKBBruxSHDBQ7bn/hairline_type1_before_54c04603.png',
+        'https://d2xsxph8kpxj0f.cloudfront.net/310519663423303126/3Qu3SALRKBBruxSHDBQ7bn/hairline_type2_before_1e0c6023.png',
+        'https://d2xsxph8kpxj0f.cloudfront.net/310519663423303126/3Qu3SALRKBBruxSHDBQ7bn/hairline_type3_before_fda909ca.png',
+        'https://d2xsxph8kpxj0f.cloudfront.net/310519663423303126/3Qu3SALRKBBruxSHDBQ7bn/hairline_type4_before_b5ed0f2c.png',
+        'https://d2xsxph8kpxj0f.cloudfront.net/310519663423303126/3Qu3SALRKBBruxSHDBQ7bn/hairline_type5_before_412619bd.png',
+      ];
+      imgs.forEach((img, i) => {
+        img.src = maleSrcs[i];
+        img.style.transform = '';
+        img.style.objectPosition = '';
+        img.style.objectFit = '';
+      });
+    }
+  }
+
   // 스텝 5 진입 시 카운터 애니메이션
   if (stepNum === 5) {
     setTimeout(() => animateCounter(), 300);
