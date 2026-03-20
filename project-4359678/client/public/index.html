@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>모발이식 후 어떻게 변화할까? | 모아만의원</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== STEP 1: 메인 히어로 페이지 ===== -->
+  <section class="step-page active" id="step-1">
+    <div class="step-header hero-header">
+      <img src="moaman_logo_official.png" alt="모아만의원 로고" class="logo logo-official" />
+    </div>
+    <div class="hero-container">
+      <div class="hero-image-wrap">
+        <img src="hero_banner.png" alt="모발이식 변화 예측" class="hero-img" onerror="this.style.display='none'" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-chart-bar" style="color:#a8e6b0; font-size:0.85rem;"></i>
+          <span class="badge-number">122,843</span>
+          <span class="badge-text">건 모발이식 사례 실제 데이터</span>
+        </div>
+        <h2 class="hero-subtitle">모발이식 변화 예측 솔루션</h2>
+        <p class="hero-tagline">Hair Matching Pro</p>
+        <h1 class="hero-title">
+          모발이식 후<br />
+          <span class="highlight">어떻게 변화할까?</span>
+        </h1>
+        <p class="hero-desc">Hair Matching Pro로 나의 변화를 예측해 보세요!</p>
+        <button class="btn-start" onclick="goToStep(2)">
+          <i class="fas fa-play"></i>&nbsp; START
+        </button>
+      </div>
+    </div>
+    <!-- 진행 표시 -->
+    <div class="progress-dots hero-dots">
+      <span class="dot active" data-step="1"></span>
+      <span class="dot" data-step="2"></span>
+      <span class="dot" data-step="3"></span>
+      <span class="dot" data-step="4"></span>
+      <span class="dot" data-step="5"></span>
+    </div>
+  </section>
+
+  <!-- ===== STEP 2: 기본정보 입력 ===== -->
+  <section class="step-page" id="step-2">
+    <div class="step-header">
+      <img src="moaman_logo_official.png" alt="모아만의원 로고" class="logo logo-official" />
+    </div>
+    <div class="step-content">
+      <div class="step-progress-bar">
+        <div class="progress-fill" style="width: 25%"></div>
+      </div>
+
+      <h2 class="step-title">기본정보 입력</h2>
+      <p class="step-desc">정확한 예측을 위해 기본 정보를 입력해 주세요.</p>
+
+      <!-- 연령대 -->
+      <div class="form-group">
+        <label class="form-label">
+          연령대
+          <span class="tooltip-wrap">
+            <i class="fas fa-info-circle tooltip-icon"></i>
+            <span class="tooltip-text">연령대에 따라 탈모 진행 속도와 이식 모발의 생착률이 달라집니다. 정확한 연령대를 선택해 주세요.</span>
+          </span>
+        </label>
+        <select id="age-group" class="form-select">
+          <option value="">연령대 선택</option>
+          <option value="20s">20대</option>
+          <option value="30s">30대</option>
+          <option value="40s">40대</option>
+          <option value="50s">50대</option>
+          <option value="60s">60대 이상</option>
+        </select>
+      </div>
+
+      <!-- 성별 -->
+      <div class="form-group">
+        <label class="form-label">
+          성별
+          <span class="tooltip-wrap">
+            <i class="fas fa-info-circle tooltip-icon"></i>
+            <span class="tooltip-text">남성과 여성의 탈모 패턴이 다르므로 성별에 맞는 맞춤형 분석을 제공합니다.</span>
+          </span>
+        </label>
+        <div class="gender-buttons">
+          <button class="gender-btn" data-value="male" onclick="selectGender(this)">
+            <i class="fas fa-mars"></i>&nbsp; 남성
+          </button>
+          <button class="gender-btn" data-value="female" onclick="selectGender(this)">
+            <i class="fas fa-venus"></i>&nbsp; 여성
+          </button>
+        </div>
+      </div>
+
+      <!-- 팁 박스 -->
+      <div class="tip-box">
+        <i class="fas fa-lightbulb tip-icon"></i>
+        <p class="tip-text">
+          <strong>알고 계셨나요?</strong> 모발이식은 20대부터 60대까지 다양한 연령층에서 성공적으로 시행됩니다.
+          모아만의원은 12만 건 이상의 데이터를 기반으로 맞춤형 예측을 제공합니다.
+        </p>
+      </div>
+    </div>
+
+    <div class="step-nav">
+      <button class="btn-prev" onclick="goToStep(1)">
+        <i class="fas fa-chevron-left"></i>&nbsp; 이전
+      </button>
+      <button class="btn-next" onclick="validateStep2()">
+        다음 &nbsp;<i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+    <div class="progress-dots">
+      <span class="dot" data-step="1"></span>
+      <span class="dot active" data-step="2"></span>
+      <span class="dot" data-step="3"></span>
+      <span class="dot" data-step="4"></span>
+      <span class="dot" data-step="5"></span>
+    </div>
+  </section>
+
+  <!-- ===== STEP 3: 헤어라인 유형 선택 (비포만) ===== -->
+  <section class="step-page" id="step-3">
+    <div class="step-header">
+      <img src="moaman_logo_official.png" alt="모아만의원 로고" class="logo logo-official" />
+    </div>
+    <div class="step-content">
+      <div class="step-progress-bar">
+        <div class="progress-fill" style="width: 50%"></div>
+      </div>
+
+      <h2 class="step-title">
+        나의 헤어라인 유형은?
+        <span class="tooltip-wrap">
+          <i class="fas fa-info-circle tooltip-icon" style="font-size:1rem;"></i>
+          <span class="tooltip-text">현재 본인의 헤어라인 유형을 선택하세요. 모아만의원에서 맞춤형 상담을 제공합니다.</span>
+        </span>
+      </h2>
+      <p class="step-desc">현재 본인의 헤어라인 유형을 선택해 주세요.</p>
+
+      <div class="hairline-grid">
+
+        <!-- 유형 1: 높고 넓은 이마라인 -->
+        <div class="hairline-card" data-type="type1" onclick="selectHairline(this, 'type1')">
+          <div class="hairline-img-wrap">
+            <img src="hairline_type1_before.png" alt="높고 넓은 이마라인" class="hairline-thumb"
+              onerror="this.src='data:image/svg+xml,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'80\' height=\'80\'><rect fill=\'%23e8f5ea\' width=\'80\' height=\'80\'/><text x=\'40\' y=\'45\' text-anchor=\'middle\' fill=\'%233a7d44\' font-size=\'10\'>수술전</text></svg>'" />
+            <div class="hairline-badge">수술전</div>
+          </div>
+          <p class="hairline-label">높고 넓은<br />이마라인</p>
+        </div>
+
+        <!-- 유형 2: M자 라인 -->
+        <div class="hairline-card" data-type="type2" onclick="selectHairline(this, 'type2')">
+          <div class="hairline-img-wrap">
+            <img src="hairline_type2_before.png" alt="M자 라인" class="hairline-thumb"
+              onerror="this.src='data:image/svg+xml,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'80\' height=\'80\'><rect fill=\'%23e8f5ea\' width=\'80\' height=\'80\'/><text x=\'40\' y=\'45\' text-anchor=\'middle\' fill=\'%233a7d44\' font-size=\'10\'>수술전</text></svg>'" />
+            <div class="hairline-badge">수술전</div>
+          </div>
+          <p class="hairline-label">M자 라인</p>
+        </div>
+
+        <!-- 유형 3: 각진 라인 -->
+        <div class="hairline-card" data-type="type3" onclick="selectHairline(this, 'type3')">
+          <div class="hairline-img-wrap">
+            <img src="hairline_type3_before.png" alt="각진 라인" class="hairline-thumb"
+              onerror="this.src='data:image/svg+xml,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'80\' height=\'80\'><rect fill=\'%23e8f5ea\' width=\'80\' height=\'80\'/><text x=\'40\' y=\'45\' text-anchor=\'middle\' fill=\'%233a7d44\' font-size=\'10\'>수술전</text></svg>'" />
+            <div class="hairline-badge">수술전</div>
+          </div>
+          <p class="hairline-label">각진 라인</p>
+        </div>
+
+        <!-- 유형 4: 3자 라인 -->
+        <div class="hairline-card" data-type="type4" onclick="selectHairline(this, 'type4')">
+          <div class="hairline-img-wrap">
+            <img src="hairline_type4_before.png" alt="3자 라인" class="hairline-thumb"
+              onerror="this.src='data:image/svg+xml,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'80\' height=\'80\'><rect fill=\'%23e8f5ea\' width=\'80\' height=\'80\'/><text x=\'40\' y=\'45\' text-anchor=\'middle\' fill=\'%233a7d44\' font-size=\'10\'>수술전</text></svg>'" />
+            <div class="hairline-badge">수술전</div>
+          </div>
+          <p class="hairline-label">3자 라인</p>
+        </div>
+
+        <!-- 유형 5: 정수리 -->
+        <div class="hairline-card" data-type="type5" onclick="selectHairline(this, 'type5')">
+          <div class="hairline-img-wrap">
+            <img src="hairline_type5_before.png" alt="정수리" class="hairline-thumb"
+              onerror="this.src='data:image/svg+xml,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'80\' height=\'80\'><rect fill=\'%23e8f5ea\' width=\'80\' height=\'80\'/><text x=\'40\' y=\'45\' text-anchor=\'middle\' fill=\'%233a7d44\' font-size=\'10\'>수술전</text></svg>'" />
+            <div class="hairline-badge">수술전</div>
+          </div>
+          <p class="hairline-label">정수리</p>
+        </div>
+
+      </div>
+
+      <!-- 팁 박스 -->
+      <div class="tip-box">
+        <i class="fas fa-lightbulb tip-icon"></i>
+        <p class="tip-text">
+          <strong>헤어라인 유형 선택!</strong> 현재 본인의 헤어라인 유형을 선택하면 모아만의원에서 맞춤형 상담을 제공합니다.
+        </p>
+      </div>
+    </div>
+
+    <div class="step-nav">
+      <button class="btn-prev" onclick="goToStep(2)">
+        <i class="fas fa-chevron-left"></i>&nbsp; 이전
+      </button>
+      <button class="btn-next" onclick="validateStep3()">
+        다음 &nbsp;<i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+    <div class="progress-dots">
+      <span class="dot" data-step="1"></span>
+      <span class="dot" data-step="2"></span>
+      <span class="dot active" data-step="3"></span>
+      <span class="dot" data-step="4"></span>
+      <span class="dot" data-step="5"></span>
+    </div>
+  </section>
+
+  <!-- ===== STEP 4: 기타정보 선택 ===== -->
+  <section class="step-page" id="step-4">
+    <div class="step-header">
+      <img src="moaman_logo_official.png" alt="모아만의원 로고" class="logo logo-official" />
+    </div>
+    <div class="step-content">
+      <div class="step-progress-bar">
+        <div class="progress-fill" style="width: 75%"></div>
+      </div>
+
+      <h2 class="step-title">기타정보 선택</h2>
+      <p class="step-desc">더 정확한 예측을 위해 추가 정보를 선택해 주세요.</p>
+
+      <!-- 탈모유전 -->
+      <div class="option-group">
+        <label class="option-label">
+          탈모유전
+          <span class="tooltip-wrap">
+            <i class="fas fa-info-circle tooltip-icon"></i>
+            <span class="tooltip-text">가족 중 탈모가 있는 경우 유전적 탈모일 가능성이 높습니다. 유전성 탈모는 진행 속도를 예측하는 데 중요한 지표입니다.</span>
+          </span>
+        </label>
+        <div class="option-buttons">
+          <button class="opt-btn" data-group="genetic" data-value="yes" onclick="selectOption(this)">있다</button>
+          <button class="opt-btn" data-group="genetic" data-value="no" onclick="selectOption(this)">없다</button>
+        </div>
+      </div>
+
+      <!-- 모발의 굵기 -->
+      <div class="option-group">
+        <label class="option-label">
+          모발의 굵기
+          <span class="tooltip-wrap">
+            <i class="fas fa-info-circle tooltip-icon"></i>
+            <span class="tooltip-text">모발이 굵을수록 이식 후 자연스러운 볼륨감을 얻기 쉽습니다. 가는 모발도 충분한 밀도로 이식하면 좋은 결과를 얻을 수 있습니다.</span>
+          </span>
+        </label>
+        <div class="option-buttons">
+          <button class="opt-btn" data-group="thickness" data-value="thin" onclick="selectOption(this)">가늘다</button>
+          <button class="opt-btn" data-group="thickness" data-value="thick" onclick="selectOption(this)">굵다</button>
+        </div>
+      </div>
+
+      <!-- 후두부 밀도 -->
+      <div class="option-group">
+        <label class="option-label">
+          후두부 밀도
+          <span class="tooltip-wrap">
+            <i class="fas fa-info-circle tooltip-icon"></i>
+            <span class="tooltip-text">후두부(뒷머리)의 모발 밀도가 높을수록 이식에 사용할 수 있는 모낭 수가 많아져 더 많은 부위에 이식이 가능합니다.</span>
+          </span>
+        </label>
+        <div class="option-buttons">
+          <button class="opt-btn" data-group="density" data-value="low" onclick="selectOption(this)">낮다</button>
+          <button class="opt-btn" data-group="density" data-value="high" onclick="selectOption(this)">높다</button>
+        </div>
+      </div>
+
+      <!-- 두피의 번들거림 -->
+      <div class="option-group">
+        <label class="option-label">
+          두피의 번들거림
+          <span class="tooltip-wrap">
+            <i class="fas fa-info-circle tooltip-icon"></i>
+            <span class="tooltip-text">두피가 번들거리는 것은 피지 분비가 활발하다는 신호입니다. 이는 탈모 진행 속도와 관련이 있을 수 있습니다.</span>
+          </span>
+        </label>
+        <div class="option-buttons">
+          <button class="opt-btn" data-group="oiliness" data-value="yes" onclick="selectOption(this)">있다</button>
+          <button class="opt-btn" data-group="oiliness" data-value="no" onclick="selectOption(this)">없다</button>
+        </div>
+      </div>
+
+      <!-- 팁 박스 -->
+      <div class="tip-box">
+        <i class="fas fa-lightbulb tip-icon"></i>
+        <p class="tip-text">
+          <strong>정확한 예측을 위해!</strong> 후두부 밀도와 모발 굵기는 이식 가능한 모낭 수를 결정하는 핵심 요소입니다.
+          모아만의원에서는 무료 상담을 통해 정확한 진단을 받으실 수 있습니다.
+        </p>
+      </div>
+    </div>
+
+    <div class="step-nav">
+      <button class="btn-prev" onclick="goToStep(3)">
+        <i class="fas fa-chevron-left"></i>&nbsp; 이전
+      </button>
+      <button class="btn-next" onclick="validateStep4()">
+        다음 &nbsp;<i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+    <div class="progress-dots">
+      <span class="dot" data-step="1"></span>
+      <span class="dot" data-step="2"></span>
+      <span class="dot" data-step="3"></span>
+      <span class="dot active" data-step="4"></span>
+      <span class="dot" data-step="5"></span>
+    </div>
+  </section>
+
+  <!-- ===== STEP 5: 결과 및 상담 신청 ===== -->
+  <section class="step-page" id="step-5">
+    <div class="step-header result-header">
+      <img src="moaman_logo_official.png" alt="모아만의원 로고" class="logo logo-official" />
+    </div>
+    <div class="result-container">
+
+      <!-- 카운터 영역 -->
+      <div class="result-count-wrap">
+        <div class="result-dots">
+          <span class="rdot active"></span>
+          <span class="rdot active"></span>
+          <span class="rdot active"></span>
+        </div>
+        <div class="result-number">
+          <span class="count-number" id="count-display">0</span>
+          <span class="count-unit">건</span>
+        </div>
+        <p class="result-sub">
+          12만 건 데이터 머신러닝 기반으로<br />
+          고객님과 상태가 유사한 사례를 분석 중입니다.
+        </p>
+      </div>
+
+      <!-- 상담 신청 폼 -->
+      <div class="result-form">
+        <h3 class="result-form-title">맞춤 결과 확인하기</h3>
+        <p class="result-form-desc">
+          이름과 연락처를 남겨주시면 전문 상담사가<br />개인 맞춤 분석 결과를 안내해 드립니다.
+        </p>
+
+        <div class="input-group">
+          <label class="input-label">이름</label>
+          <input type="text" id="result-name" class="form-input" placeholder="성함을 입력해주세요" />
+        </div>
+
+        <div class="input-group">
+          <label class="input-label">휴대폰</label>
+          <div class="phone-wrap">
+            <select class="phone-prefix">
+              <option>010</option>
+              <option>011</option>
+              <option>016</option>
+              <option>017</option>
+              <option>019</option>
+            </select>
+            <input type="tel" id="result-phone" class="form-input phone-input" placeholder="번호를 입력해주세요" />
+          </div>
+        </div>
+
+        <div class="privacy-check">
+          <input type="checkbox" id="privacy-agree" />
+          <label for="privacy-agree">개인정보 수집 및 이용에 동의합니다</label>
+        </div>
+        <p class="privacy-note">
+          수집된 개인정보는 상담 목적으로만 활용되며, 상담 완료 후 즉시 파기됩니다.
+        </p>
+
+        <button class="btn-result" onclick="submitForm()">
+          <i class="fas fa-search"></i>&nbsp; 결과보기
+        </button>
+      </div>
+
+    </div>
+
+    <div class="step-nav">
+      <button class="btn-prev" onclick="goToStep(4)">
+        <i class="fas fa-chevron-left"></i>&nbsp; 이전
+      </button>
+      <button class="btn-next" onclick="submitForm()" style="visibility:hidden;">
+        다음 &nbsp;<i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+
+    <div class="progress-dots result-progress-dots">
+      <span class="dot" data-step="1"></span>
+      <span class="dot" data-step="2"></span>
+      <span class="dot" data-step="3"></span>
+      <span class="dot" data-step="4"></span>
+      <span class="dot active" data-step="5"></span>
+    </div>
+  </section>
+
+  <!-- ===== 알림 토스트 ===== -->
+  <div class="toast" id="toast-msg"></div>
+
+  <!-- ===== 완료 화면 ===== -->
+  <div class="complete-overlay" id="complete-screen" style="display:none;">
+    <div class="complete-content">
+      <div class="complete-icon">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h2 class="complete-title">상담 신청이 완료되었습니다!</h2>
+      <p class="complete-desc">
+        모아만의원 전문 상담사가<br />
+        영업일 기준 1일 이내로 연락드리겠습니다.
+      </p>
+      <div class="complete-info">
+        <p><i class="fas fa-phone"></i>&nbsp; 02-543-0033</p>
+        <p><i class="fas fa-clock"></i>&nbsp; 월~금 10:00 ~ 19:00 / 토 10:00 ~ 16:00</p>
+        <p><i class="fas fa-map-marker-alt"></i>&nbsp; 서울특별시 강남구 신사동</p>
+      </div>
+      <button class="btn-restart" onclick="restartForm()">
+        <i class="fas fa-redo"></i>&nbsp; 처음부터 다시 하기
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
